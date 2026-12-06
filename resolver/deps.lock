@@ -15,7 +15,7 @@
       ".",
       "runner"
     ],
-    "manifest_sha256": "089edc76ba870c2be53b6f632472a141a2ab229ce7c415f035058f1434c86e21"
+    "manifest_sha256": "6efc139045e7f2103dd2fef1d1f5878e7f00384a0d8c9323faa1b05b09473c90"
   },
   "cooldown": {
     "default": "48h",
@@ -345,6 +345,20 @@
       "repository": "central",
       "url": "https://repo.maven.apache.org/maven2/org/clojure/core.memoize/1.1.266/core.memoize-1.1.266.jar",
       "sha256": "5792a21d6d90a1f5e68d4a10f65607aa21f6c484eb9d1a421cefc1f8ac26f18e",
+      "published_at": null,
+      "git": null
+    },
+    {
+      "id": "org.clojure/clojure:1.12.8:jar",
+      "kind": "mvn",
+      "group": "org.clojure",
+      "name": "clojure",
+      "version": "1.12.8",
+      "extension": "jar",
+      "classifier": null,
+      "repository": "central",
+      "url": "https://repo.maven.apache.org/maven2/org/clojure/clojure/1.12.8/clojure-1.12.8.jar",
+      "sha256": "7fbd2337e34ac57cb501d1b2238ca2544535e2cd62de271d3800f8d2afcfffb7",
       "published_at": null,
       "git": null
     },
@@ -1021,20 +1035,6 @@
       "git": null
     },
     {
-      "id": "org.clojure/clojure:1.12.7:jar",
-      "kind": "mvn",
-      "group": "org.clojure",
-      "name": "clojure",
-      "version": "1.12.7",
-      "extension": "jar",
-      "classifier": null,
-      "repository": "central",
-      "url": "https://repo.maven.apache.org/maven2/org/clojure/clojure/1.12.7/clojure-1.12.7.jar",
-      "sha256": "97dd1a679d96c426133b4e4b7d39ee1ad8c49ad7ef5c5d7aaf691b56e6af8f0a",
-      "published_at": null,
-      "git": null
-    },
-    {
       "id": "org.clojure/tools.cli:1.4.256:jar",
       "kind": "mvn",
       "group": "org.clojure",
@@ -1206,7 +1206,7 @@
   "skipped": [],
   "modules": {
     ".": {
-      "manifest_sha256": "089edc76ba870c2be53b6f632472a141a2ab229ce7c415f035058f1434c86e21",
+      "manifest_sha256": "6efc139045e7f2103dd2fef1d1f5878e7f00384a0d8c9323faa1b05b09473c90",
       "lib": "io.github.brutasse/rig-resolver",
       "version": "v0.6.1",
       "main": "Main",
@@ -1219,7 +1219,7 @@
         "cheshire/cheshire:6.2.1:jar",
         "cljfmt/cljfmt:0.9.2:jar",
         "io.github.clojure/tools.build:0.10.14:jar",
-        "org.clojure/clojure:1.12.7:jar",
+        "org.clojure/clojure:1.12.8:jar",
         "org.clojure/tools.deps:0.32.1650:jar",
         "org.clojure/tools.namespace:1.5.1:jar",
         "rewrite-clj/rewrite-clj:1.3.59:jar",
@@ -1290,7 +1290,7 @@
             "cljfmt/cljfmt:0.9.2:jar",
             "io.github.clojure/tools.build:0.10.14:jar",
             "lambdaisland/kaocha:1.91.1392:jar",
-            "org.clojure/clojure:1.12.7:jar",
+            "org.clojure/clojure:1.12.8:jar",
             "org.clojure/tools.deps:0.32.1650:jar",
             "org.clojure/tools.namespace:1.5.1:jar",
             "rewrite-clj/rewrite-clj:1.3.59:jar",
@@ -1409,7 +1409,7 @@
       }
     },
     "runner": {
-      "manifest_sha256": "366a81d1bc0e6814b8236c741d7f88a1d9d633ff7f3b33aa020a79643c38b6be",
+      "manifest_sha256": "ba133193a29a3d68e177d91d240aab9a21052ff70bb1a4f37c90f580ba41ca45",
       "lib": "io.github.brutasse/rig-runner",
       "version": "v0.6.1",
       "jvm-opts": [],
@@ -1418,7 +1418,7 @@
         "src"
       ],
       "classpath": [
-        "org.clojure/clojure:1.12.7:jar",
+        "org.clojure/clojure:1.12.8:jar",
         "org.clojure/core.specs.alpha:0.4.74:jar",
         "org.clojure/spec.alpha:0.5.238:jar"
       ],
