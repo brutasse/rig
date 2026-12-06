@@ -15,7 +15,7 @@
       ".",
       "runner"
     ],
-    "manifest_sha256": "089edc76ba870c2be53b6f632472a141a2ab229ce7c415f035058f1434c86e21"
+    "manifest_sha256": "86f4b733653b5c88deb5c2aa560e195d20df827beeb39a6c261c686951a76d59"
   },
   "cooldown": {
     "default": "48h",
@@ -233,20 +233,6 @@
       "repository": "clojars",
       "url": "https://repo.clojars.org/progrock/progrock/0.1.2/progrock-0.1.2.jar",
       "sha256": "0259feb5b02476eb300b7d64e543eb54ce4ac3dcae5398310f1642768fd53f2a",
-      "published_at": null,
-      "git": null
-    },
-    {
-      "id": "org.clojure/tools.deps.edn:0.10.63:jar",
-      "kind": "mvn",
-      "group": "org.clojure",
-      "name": "tools.deps.edn",
-      "version": "0.10.63",
-      "extension": "jar",
-      "classifier": null,
-      "repository": "central",
-      "url": "https://repo.maven.apache.org/maven2/org/clojure/tools.deps.edn/0.10.63/tools.deps.edn-0.10.63.jar",
-      "sha256": "1d7bc40c204fee39c688e60e8c47c6dc00ed6616464ddcab08ac144ef2d903ae",
       "published_at": null,
       "git": null
     },
@@ -513,20 +499,6 @@
       "repository": "clojars",
       "url": "https://repo.clojars.org/aero/aero/1.1.6/aero-1.1.6.jar",
       "sha256": "f4b0a9272da50c8091c5529c9fe355c47234f1eeb95fe92296e2c23f787f3d22",
-      "published_at": null,
-      "git": null
-    },
-    {
-      "id": "org.clojure/tools.deps:0.32.1650:jar",
-      "kind": "mvn",
-      "group": "org.clojure",
-      "name": "tools.deps",
-      "version": "0.32.1650",
-      "extension": "jar",
-      "classifier": null,
-      "repository": "central",
-      "url": "https://repo.maven.apache.org/maven2/org/clojure/tools.deps/0.32.1650/tools.deps-0.32.1650.jar",
-      "sha256": "5017ef6ee2c159446629791af39b8e41fa476b05b75c1f9bf7aefc0eafb14d84",
       "published_at": null,
       "git": null
     },
@@ -825,6 +797,20 @@
       "git": null
     },
     {
+      "id": "org.clojure/tools.deps:0.33.1655:jar",
+      "kind": "mvn",
+      "group": "org.clojure",
+      "name": "tools.deps",
+      "version": "0.33.1655",
+      "extension": "jar",
+      "classifier": null,
+      "repository": "central",
+      "url": "https://repo.maven.apache.org/maven2/org/clojure/tools.deps/0.33.1655/tools.deps-0.33.1655.jar",
+      "sha256": "94b334becf219d40f222fe8fa560cd54c662d58d612c31969d14a08a79be2aba",
+      "published_at": null,
+      "git": null
+    },
+    {
       "id": "org.clojure/tools.gitlibs:2.6.217:jar",
       "kind": "mvn",
       "group": "org.clojure",
@@ -1003,6 +989,20 @@
       "repository": "central",
       "url": "https://repo.maven.apache.org/maven2/eu/maveniverse/maven/mima/runtime/standalone-shared/2.4.48/standalone-shared-2.4.48.jar",
       "sha256": "82c0a73a084083abe91d239c79c1d362ca118267102cbe2838fb65556da9f39f",
+      "published_at": null,
+      "git": null
+    },
+    {
+      "id": "org.clojure/tools.deps.edn:0.11.67:jar",
+      "kind": "mvn",
+      "group": "org.clojure",
+      "name": "tools.deps.edn",
+      "version": "0.11.67",
+      "extension": "jar",
+      "classifier": null,
+      "repository": "central",
+      "url": "https://repo.maven.apache.org/maven2/org/clojure/tools.deps.edn/0.11.67/tools.deps.edn-0.11.67.jar",
+      "sha256": "da363d54f433316b116bd888f097be3507449049d84a04e7dbd1e98e0d1e335c",
       "published_at": null,
       "git": null
     },
@@ -1206,7 +1206,7 @@
   "skipped": [],
   "modules": {
     ".": {
-      "manifest_sha256": "089edc76ba870c2be53b6f632472a141a2ab229ce7c415f035058f1434c86e21",
+      "manifest_sha256": "86f4b733653b5c88deb5c2aa560e195d20df827beeb39a6c261c686951a76d59",
       "lib": "io.github.brutasse/rig-resolver",
       "version": "v0.6.1",
       "main": "Main",
@@ -1220,7 +1220,7 @@
         "cljfmt/cljfmt:0.9.2:jar",
         "io.github.clojure/tools.build:0.10.14:jar",
         "org.clojure/clojure:1.12.7:jar",
-        "org.clojure/tools.deps:0.32.1650:jar",
+        "org.clojure/tools.deps:0.33.1655:jar",
         "org.clojure/tools.namespace:1.5.1:jar",
         "rewrite-clj/rewrite-clj:1.3.59:jar",
         "com.fasterxml.jackson.core/jackson-core:2.21.8:jar",
@@ -1236,7 +1236,7 @@
         "eu.maveniverse.maven.mima.runtime/standalone-static:2.4.48:jar",
         "org.clojure/data.xml:0.2.0-alpha11:jar",
         "org.clojure/tools.cli:1.4.256:jar",
-        "org.clojure/tools.deps.edn:0.10.63:jar",
+        "org.clojure/tools.deps.edn:0.11.67:jar",
         "org.clojure/tools.deps.maven-s3-transporter:0.1.4:jar",
         "org.clojure/tools.gitlibs:2.6.217:jar",
         "org.clojure/java.classpath:1.1.1:jar",
@@ -1291,7 +1291,7 @@
             "io.github.clojure/tools.build:0.10.14:jar",
             "lambdaisland/kaocha:1.91.1392:jar",
             "org.clojure/clojure:1.12.7:jar",
-            "org.clojure/tools.deps:0.32.1650:jar",
+            "org.clojure/tools.deps:0.33.1655:jar",
             "org.clojure/tools.namespace:1.5.1:jar",
             "rewrite-clj/rewrite-clj:1.3.59:jar",
             "com.fasterxml.jackson.core/jackson-core:2.21.8:jar",
@@ -1317,7 +1317,7 @@
             "eu.maveniverse.maven.mima.runtime/standalone-static:2.4.48:jar",
             "org.clojure/data.xml:0.2.0-alpha11:jar",
             "org.clojure/tools.cli:1.4.256:jar",
-            "org.clojure/tools.deps.edn:0.10.63:jar",
+            "org.clojure/tools.deps.edn:0.11.67:jar",
             "org.clojure/tools.deps.maven-s3-transporter:0.1.4:jar",
             "org.clojure/tools.gitlibs:2.6.217:jar",
             "org.clojure/java.classpath:1.1.1:jar",
