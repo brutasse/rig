@@ -15,7 +15,7 @@
 #
 #   COPY --from=ghcr.io/brutasse/rig:latest /usr/local/bin/rig /usr/local/bin/
 
-FROM eclipse-temurin:21-jdk-jammy
+FROM eclipse-temurin:21-jdk-jammy@sha256:d8f38a1b0dd10ea48bfdd161614157d29ef6154ca86371446dcd54cadcda8faf
 
 # TARGETARCH is set per-platform by buildx; plain `docker build` injects the
 # host arch. No default: one would override the per-platform value in every
