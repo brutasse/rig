@@ -20,6 +20,7 @@ jobs:
     steps:
       - uses: actions/configure-pages@v6.0.0
       - uses: actions/checkout@v7.0.1
+      # renovate: datasource=github-releases depName=brutasse/colophon
       - run: docker run --rm -v "$PWD:/site" -w /site ghcr.io/brutasse/colophon:v0.4.9 build --check --out site
       - uses: actions/upload-pages-artifact@v5.0.0
         with:
